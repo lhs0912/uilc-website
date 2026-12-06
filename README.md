@@ -1,50 +1,58 @@
-# Utah Independent Living Center Website
+# Utah Independent Living Center — Website
 
-A modern, accessible website for the Utah Independent Living Center (UILC), built by Westminster University CMPT 375 students.
+## Project Overview
 
-**Tech Stack:** Next.js, React, TypeScript, Tailwind CSS v4
+This website was developed as a collaborative project for the Utah Independent Living Center (UILC) during the Spring 2026 semester at Westminster University as part of the CMPT 375 course.
 
-## Quick Start
+The project aimed to create an accessible, responsive, and user-friendly website that supports the organization's mission and helps individuals with disabilities access information, services, and community resources.
 
-```bash
-git clone https://github.com/wu-cmpt375-2026spring/uilc-website.git
-cd uilc-website
-nvm use 20
-npm install
-cp .env.example .env.local
-npm run dev
-# Open http://localhost:3000
-```
+## Project Objectives
 
-## Team Structure
+- Create an intuitive and accessible user experience.
+- Develop a responsive website across different devices.
+- Improve the organization and presentation of information.
+- Apply software development practices in a collaborative, real-world project.
 
-| Team | Routes | Components |
-|------|--------|------------|
-| **Help** | `/help/*` | `components/help/` |
-| **Support** | `/support/*` | `components/support/` |
-| **Learn** | `/learn/*` | `components/learn/` |
+## Technologies Used
 
-## Documentation
+- Next.js
+- React
+- Tailwind CSS
+- Git & GitHub
 
-| Doc | What's Inside |
-|-----|---------------|
-| [Getting Started](./docs/GETTING_STARTED.md) | Prerequisites, setup, VS Code extensions, troubleshooting |
-| [Project Architecture](./docs/PROJECT_ARCHITECTURE.md) | How the codebase works — folders, routing, Tailwind, React components |
-| [Component Guide](./docs/COMPONENT_GUIDE.md) | Component assignments with full specs and examples |
-| [Git Standards](./docs/GIT_STANDARDS.md) | Branch strategy, commit format, PR workflow |
-| [GitHub Enforcement](./docs/GITHUB_ENFORCEMENT.md) | Honor code, labels, review process (Lauren only) |
+## Running the Project Locally
 
-## Available Scripts
+Clone the repository:
 
-| Command | Description |
-|---------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Build for production |
-| `npm run lint` | Run ESLint |
+`git clone https://github.com/lhs0912/uilc-website.git`
 
-## Important Rules
+Navigate to the project directory:
 
-1. **Never push directly** to `main`, `dev`, or team branches
-2. **Always create feature branches** from your team branch
-3. **Use design tokens** from `globals.css` — no hardcoded colors
-4. **Read the docs** before writing code — start with [Getting Started](./docs/GETTING_STARTED.md)
+`cd uilc-website`
+
+Install dependencies:
+
+`npm install`
+
+Start the development server:
+
+`npm run dev`
+
+Open `http://localhost:3000` in your browser.
+
+## Project Credits
+
+This project was developed collaboratively by students at Westminster University as part of CMPT 375 during Spring 2026.
+
+This repository is a portfolio copy of the original team project, intended to showcase my academic experience, technical skills, and participation in collaborative software development.
+
+Credit goes to all team members who contributed to the project.
+
+## Developer
+
+**Larissa Helena Silveira**
+
+Computer Science student at Westminster University.
+
+- [GitHub](https://github.com/lhs0912)
+- [Portfolio](https://larissahelena.com)
