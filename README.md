@@ -20,26 +20,6 @@ The project aimed to create an accessible, responsive, and user-friendly website
 - Tailwind CSS
 - Git & GitHub
 
-## Running the Project Locally
-
-Clone the repository:
-
-`git clone https://github.com/lhs0912/uilc-website.git`
-
-Navigate to the project directory:
-
-`cd uilc-website`
-
-Install dependencies:
-
-`npm install`
-
-Start the development server:
-
-`npm run dev`
-
-Open `http://localhost:3000` in your browser.
-
 ## Project Credits
 
 This project was developed collaboratively by students at Westminster University as part of CMPT 375 during Spring 2026.
@@ -47,12 +27,3 @@ This project was developed collaboratively by students at Westminster University
 This repository is a portfolio copy of the original team project, intended to showcase my academic experience, technical skills, and participation in collaborative software development.
 
 Credit goes to all team members who contributed to the project.
-
-## Developer
-
-**Larissa Helena Silveira**
-
-Computer Science student at Westminster University.
-
-- [GitHub](https://github.com/lhs0912)
-- [Portfolio](https://larissahelena.com)
